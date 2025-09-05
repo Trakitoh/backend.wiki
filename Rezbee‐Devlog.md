@@ -11,3 +11,4 @@ Misc
 - Ran into `OSError` when upgrading pip (`python.exe -m pip install --upgrade pip`)
   - Then ran into error where it upgraded to pip version 22 instead of 25
   - running pip upgrade again solved it
+- Used [PostgreSQL tutorial](https://neon.com/postgresql/postgresql-getting-started/install-postgresql) for setting up SQL on windows (not docker)
